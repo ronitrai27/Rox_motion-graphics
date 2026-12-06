@@ -41,5 +41,18 @@ Needs Node 22+, Python 3, ffmpeg (`pip install imageio-ffmpeg` is enough), optio
 3. **Sound**: `fetch_sfx.py` or cinetic `sfx.mjs`, cue sheet on exact frames (`references/sound-workflow.md`).
 4. **Check**: loudness with ffmpeg ebur128, scrub in Remotion Studio, listen. Render only when asked.
 
-## Licence / credits
+## Built with / credits
+What the two demos in `demo/` were actually made with (honest list):
+
+| Item | Role | How it was used |
+|---|---|---|
+| [Remotion](https://www.remotion.dev) 4 (`@remotion/cli`, `@remotion/google-fonts`: Inter, Instrument Serif), React, TypeScript | Rendering both demos | Used directly (code) |
+| This skill: `analyze_video.py`, `rox-kit.tsx`, references | Analysis of 3 reference reels; v1 build | Used directly |
+| [cinetic](https://github.com/Leonxlnx/cinetic) (MIT) | v2: project scaffold, kit components, `sfx.mjs`, Mixkit sounds, "South Waves" music bed | Used directly (files and scripts, not via the Skill tool) |
+| [Openverse API](https://api.openverse.org) (CC0 sounds from Freesound) | v1 sound effects via `scripts/fetch_sfx.py` | Used directly |
+| ffmpeg (`imageio-ffmpeg`), librosa, numpy, Pillow | Frame sheets, BPM/beat grid, loudness check | Used directly |
+| real-sfx (separate, not public) | Only the *idea* of one cue sheet with sounds on exact frames; its scripts were not run | Concept only |
+| remotion-best-practices, reanimate | Referenced in `SKILL.md` as optional companions | Not used for the demos |
+
+## Licence
 MIT. Demo sounds: Openverse CC0 (v1) and Mixkit free licence (v2); see credit files in `demo/`. Never ship others' logos or music unlicensed.
